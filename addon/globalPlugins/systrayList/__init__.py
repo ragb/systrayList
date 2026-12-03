@@ -20,6 +20,7 @@ import windowUtils
 # from UIAHandler import handler
 # import comtypes
 import ctypes
+from comtypes import COMError
 import gui
 import addonHandler
 
@@ -78,6 +79,47 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
 			leafs.append((o.name, o.location))
 		return leafs
 
+	def _findTaskbarUIALeafs(self, classNamePrefix):
+		"""
+		Create a list of (obj.name, obj.location) for the UIA elements on the taskbar
+		whose class name starts with classNamePrefix.
+		Since Windows 11 26H2 the taskbar buttons and the system tray buttons share
+		a single container, so they can only be told apart by their class names
+		(Taskbar.TaskListButtonAutomationPeer and SystemTray.*).
+		"""
+		import UIAHandler
+
+		if not UIAHandler.handler:
+			return []
+		h = winUser.FindWindow("Shell_TrayWnd", None)
+		if not h:
+			return []
+		client = UIAHandler.handler.clientObject
+		TreeScope_Descendants = 4
+		try:
+			elements = client.ElementFromHandle(h).FindAll(
+				TreeScope_Descendants,
+				client.CreateTrueCondition(),
+			)
+		except COMError:
+			return []
+		leafs = []
+		for i in range(elements.Length if elements else 0):
+			element = elements.GetElement(i)
+			try:
+				if not (element.CurrentClassName or "").startswith(classNamePrefix):
+					continue
+				name = element.CurrentName or ""
+				rect = element.CurrentBoundingRectangle
+			except COMError:
+				continue
+			# Some names span several lines (e.g. network status); show them on one line.
+			name = ", ".join(line.strip() for line in name.splitlines() if line.strip())
+			if not name:
+				continue
+			leafs.append((name, (rect.left, rect.top, rect.right - rect.left, rect.bottom - rect.top)))
+		return leafs
+
 	def _findAccessibleLeafsFromWindowClassPath11_22h2(self):
 		"""
 		Create a list of (obj.name, obj.location)
@@ -125,9 +167,11 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
 			win11_22h2 = getWinVer() >= WinVersion(major=10, minor=0, build=22621)
 			win11 = getWinVer() >= WinVersion(major=10, minor=0, build=22000)
 		except ImportError:
-			win11 = False
+			win11_22h2 = win11 = False
 		if win11_22h2:
-			objects = self._findAccessibleLeafsFromWindowClassPath11_22h2()
+			objects = self._findTaskbarUIALeafs("SystemTray.")
+			if not objects:
+				objects = self._findAccessibleLeafsFromWindowClassPath11_22h2()
 		elif win11:
 			objects = self._findAccessibleLeafsFromWindowClassPath11(path11)
 		else:
@@ -139,7 +183,9 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
 
 		win11_25h2 = getWinVer() >= WinVersion(major=10, minor=0, build=26200)
 		if win11_25h2:
-			objects = self._findAccessibleTaskbarLeafs_win11_25H2()
+			objects = self._findTaskbarUIALeafs("Taskbar.TaskListButtonAutomationPeer")
+			if not objects:
+				objects = self._findAccessibleTaskbarLeafs_win11_25H2()
 		else:
 			objects = self._findAccessibleLeafsFromWindowClassPath(
 				("Shell_TrayWnd", "RebarWindow32", "MSTaskSwWClass", "MSTaskListWClass"),
@@ -256,9 +302,9 @@ class SystrayListDialog(wx.Dialog):
 
 	def makeBindingClickFunction(self, *events):
 		def func(event):
-			index = self.listBox.GetSelections()
-			if index is not None:
-				location = self.systray[index[0]][1]
+			index = self.listBox.GetSelection()
+			if 0 <= index < len(self.systray):
+				location = self.systray[index][1]
 				mouseEvents(location, *events)
 			self.Hide()
 
@@ -271,5 +317,6 @@ class SystrayListDialog(wx.Dialog):
 		self.tasksLabel.SetLabel(label)
 		self.systray = systray
 		self.listBox.SetItems([obj[0] for obj in self.systray])
-		self.listBox.Select(0)
+		if self.systray:
+			self.listBox.Select(0)
 		self.listBox.SetFocus()
