@@ -9,7 +9,7 @@ Rui посвятил большую часть своей жизни тому, �
 ---
 
 * Авторы: Rui Fontes, Rui Batista, Joseph Lee, Участники сообщества NVDA
-* Минимальная версия NVDA: 2021.1
+* Minimum NVDA version: 2026.1
 * Последняя протестированная версия NVDA: 2026.2
 
 Это дополнение позволит читать и активировать значки области уведомлений или панели задач, предоставляя их список для удобного с ними взаимодействия. После установки дополнения, нажмите NVDA+f11 однократно для вызова окна со списком значков области уведомлений или дважды быстро для вызова списка значков панели задач с запущенными приложениями.
@@ -17,6 +17,14 @@ Rui посвятил большую часть своей жизни тому, �
 Обратите внимание, что вы можете получить доступ к системному лотку Windows в любом программном обеспечении для чтения с экрана, нажав Windows+B, а к панели задач - нажав Windows+T. Этот плагин полезен только для того, чтобы сделать переход от JAWS к Windows более плавным и избежать некоторых всплывающих подсказок, которые могут появляться при циклическом перемещении по системному лотку с помощью клавиатуры Windows.
 
 ## Журнал изменений
+
+### 2026.12.06
+
+* Fixed the system tray and taskbar lists on Windows 11 26H2, where they could fail to open. The lists now work the same way on all Windows 11 releases, including 24H2 and 25H2.
+* Fixed the error sound when clicking an item in the list.
+* The system tray list no longer includes the Clock and Show desktop buttons.
+* The lists now say so when there is nothing to show.
+* The minimum supported NVDA version is now 2026.1, so the add-on requires Windows 10 or later.
 
 ### 2026.08.24
 

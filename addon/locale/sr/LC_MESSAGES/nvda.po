@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: nvdaaddons\n"
 "Report-Msgid-Bugs-To: 'nvda-translations@groups.io'\n"
-"POT-Creation-Date: 2026-10-06 22:48+0000\n"
-"PO-Revision-Date: 2026-11-16 23:53\n"
+"POT-Creation-Date: 2026-12-08 14:07+0000\n"
+"PO-Revision-Date: 2026-12-08 14:09\n"
 "Last-Translator: \n"
 "Language-Team: Serbian (Latin)\n"
 "Language: sr_CS\n"
@@ -17,43 +17,53 @@ msgstr ""
 "X-Crowdin-File: systrayList.pot\n"
 "X-Crowdin-File-ID: 340\n"
 
-#: addon\globalPlugins\systrayList\__init__.py:107
+#: addon\globalPlugins\systrayList\__init__.py:149
 msgid "Shows the list of buttons on the System Tray. If pressed twice quickly, shows the items on the taskbar."
 msgstr "Prikazuje listu dugmadi na sistemskoj traci. Ako se pritisne dva puta, biće izlistani programi na programskoj traci."
 
 #. Translators: Name of the section in "Input gestures" dialog.
-#: addon\globalPlugins\systrayList\__init__.py:110
+#: addon\globalPlugins\systrayList\__init__.py:152
 msgid "Systray list"
 msgstr "Ikone sistemske trake"
 
-#: addon\globalPlugins\systrayList\__init__.py:135
+#: addon\globalPlugins\systrayList\__init__.py:170
 msgid "System Tray List"
 msgstr "Ikone sistemske trake"
 
-#: addon\globalPlugins\systrayList\__init__.py:135
+#: addon\globalPlugins\systrayList\__init__.py:171
 msgid "Icons on the System Tray:"
 msgstr "Ikone na sistemskoj traci:"
 
-#: addon\globalPlugins\systrayList\__init__.py:149
+#. Translators: Shown in the system tray list dialog when no icons were found.
+#: addon\globalPlugins\systrayList\__init__.py:173
+msgid "No icons found on the System Tray."
+msgstr ""
+
+#: addon\globalPlugins\systrayList\__init__.py:185
 msgid "Taskbar List"
 msgstr "Ikone na programskoj traci"
 
-#: addon\globalPlugins\systrayList\__init__.py:150
+#: addon\globalPlugins\systrayList\__init__.py:186
 msgid "Icons of running applications on the taskbar:"
 msgstr "Ikone pokrenutih aplikacija na programskoj traci:"
 
+#. Translators: Shown in the taskbar list dialog when no running applications were found.
+#: addon\globalPlugins\systrayList\__init__.py:188
+msgid "No running applications found on the taskbar."
+msgstr ""
+
 #. Translators: A button on the system tray list dialog to perform left mouse click.
-#: addon\globalPlugins\systrayList\__init__.py:211
+#: addon\globalPlugins\systrayList\__init__.py:225
 msgid "&Left Click"
 msgstr "&Levi klik"
 
 #. Translators: A button in the system tray list dialog to perform left double mouse click.
-#: addon\globalPlugins\systrayList\__init__.py:215
+#: addon\globalPlugins\systrayList\__init__.py:229
 msgid "Left &Double Click"
 msgstr "Dvostruki levi &klik"
 
-#. Translators: A button in the system tray list dialog to perform right mouse click.
-#: addon\globalPlugins\systrayList\__init__.py:219
+#. Translators: A button on the system tray list dialog to perform right mouse click.
+#: addon\globalPlugins\systrayList\__init__.py:233
 msgid "&Right Click"
 msgstr "&Desni klik"
 
@@ -73,6 +83,6 @@ msgstr "Ako jednom pritisnete NVDA+F11 biće izlistane ikone na sistemskoj traci
 #. Brief changelog for this version
 #. Translators: what's new content for the add-on version to be shown in the add-on store
 #: buildVars.py:29
-msgid "Updated the Polish translation and documentation."
+msgid "Fixed the system tray and taskbar lists on Windows 11 26H2, where they could fail to open. Fixed the error sound when clicking an item. The system tray list no longer includes the Clock and Show desktop buttons. The minimum supported NVDA version is now 2026.1 (Windows 10 or later)."
 msgstr ""
 

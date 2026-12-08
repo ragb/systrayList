@@ -9,7 +9,7 @@
 ---
 
 * Автори: Rui Fontes, Rui Batista, Joseph Lee, учасники спільноти NVDA
-* Мінімальна версія NVDA: 2021.1
+* Minimum NVDA version: 2026.1
 * Остання перевірена версія NVDA: 2026.2
 
 Це доповнення дає змогу читати й активувати іконки системної панелі або панелі завдань у списку, що полегшує доступ до цих елементів і взаємодію з ними. Після встановлення доповнення натисніть NVDA+F11 один раз, щоб відкрити діалог з елементами системної панелі, або двічі, щоб відобразити елементи панелі завдань, тобто запущені наразі програми.
@@ -17,6 +17,14 @@
 Зверніть увагу, що в будь-якій програмі читання з екрана можна отримати доступ до системної панелі Windows за допомогою Windows+B, а до панелі завдань — за допомогою Windows+T. Це доповнення слугує лише для полегшення переходу з JAWS for Windows та уникнення спливних підказок, які можуть з’являтися під час переміщення між елементами системної панелі за допомогою стандартних клавіатурних засобів Windows.
 
 ## Список змін
+
+### 2026.12.06
+
+* Fixed the system tray and taskbar lists on Windows 11 26H2, where they could fail to open. The lists now work the same way on all Windows 11 releases, including 24H2 and 25H2.
+* Fixed the error sound when clicking an item in the list.
+* The system tray list no longer includes the Clock and Show desktop buttons.
+* The lists now say so when there is nothing to show.
+* The minimum supported NVDA version is now 2026.1, so the add-on requires Windows 10 or later.
 
 ### 2026.08.24
 
