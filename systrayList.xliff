@@ -1,6 +1,6 @@
 <?xml version="1.0"?>
 <xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0" srcLang="en">
-<file id="readme.md" original="https://raw.githubusercontent.com/ragb/systrayList/b57ee7c5cf5006639e4bca4cb3f6a9a7b5fe3fb8/readme.md">
+<file id="readme.md" original="https://raw.githubusercontent.com/ragb/systrayList/1688965246279148004e2ed75f14971d54492177/readme.md">
 <skeleton>
 # $(ID:167bcab0-b5b1-4e51-98e9-fc153cbbb8d7)
 
@@ -13,7 +13,7 @@ $(ID:d24a2ea5-db32-4b74-bc34-2ce94f370dd1)
 $(ID:7ee50bc4-44e7-49ed-ad28-aa1268ae04e8)
 
 * $(ID:bf5f2d41-2bf8-4ace-9d89-a19506c0b6b5)
-* $(ID:4736375e-8a7b-4689-acfd-78205c60be01)
+* $(ID:dec43ce9-7ea0-47e4-9c71-32715a72ecf4)
 * $(ID:ef806f39-1cb1-4757-ba17-b14daa5aced0)
 
 $(ID:08b670e8-4aab-4922-9f3c-bed2522be2ce)
@@ -21,6 +21,14 @@ $(ID:08b670e8-4aab-4922-9f3c-bed2522be2ce)
 $(ID:e959f2a8-7a6f-4836-8134-20c14643d111)
 
 ## $(ID:7262ee38-0e92-4737-b8fd-f99ea7e77171)
+
+### $(ID:1e343e63-3782-495a-8124-4c6a64b6c198)
+
+* $(ID:5cdfa8b7-778a-4607-a253-7f09d68dd4a4)
+* $(ID:b9427d9c-a156-4b12-a211-4d8160c75d2d)
+* $(ID:4be76b07-19d2-43b1-8605-05cf9caf6954)
+* $(ID:17f7a421-9193-460d-a6aa-eeeda02ada75)
+* $(ID:f5618a10-050e-4b49-8e00-0569aa46c07d)
 
 ### $(ID:5c7148d4-f840-46af-99da-dfbd1c9128b3)
 
@@ -83,13 +91,13 @@ $(ID:e959f2a8-7a6f-4836-8134-20c14643d111)
 <source>Authors: Rui Fontes, Rui Batista, Joseph Lee, NVDA Community contributors</source>
 </segment>
 </unit>
-<unit id="4736375e-8a7b-4689-acfd-78205c60be01">
+<unit id="dec43ce9-7ea0-47e4-9c71-32715a72ecf4">
 <notes>
 <note appliesTo="source">line: 13</note>
 <note appliesTo="source">prefix: * </note>
 </notes>
 <segment>
-<source>Minimum NVDA version: 2021.1</source>
+<source>Minimum NVDA version: 2026.1</source>
 </segment>
 </unit>
 <unit id="ef806f39-1cb1-4757-ba17-b14daa5aced0">
@@ -126,9 +134,63 @@ $(ID:e959f2a8-7a6f-4836-8134-20c14643d111)
 <source>Changelog</source>
 </segment>
 </unit>
-<unit id="5c7148d4-f840-46af-99da-dfbd1c9128b3">
+<unit id="1e343e63-3782-495a-8124-4c6a64b6c198">
 <notes>
 <note appliesTo="source">line: 22</note>
+<note appliesTo="source">prefix: ### </note>
+</notes>
+<segment>
+<source>2026.12.06</source>
+</segment>
+</unit>
+<unit id="5cdfa8b7-778a-4607-a253-7f09d68dd4a4">
+<notes>
+<note appliesTo="source">line: 24</note>
+<note appliesTo="source">prefix: * </note>
+</notes>
+<segment>
+<source>Fixed the system tray and taskbar lists on Windows 11 26H2, where they could fail to open. The lists now work the same way on all Windows 11 releases, including 24H2 and 25H2.</source>
+</segment>
+</unit>
+<unit id="b9427d9c-a156-4b12-a211-4d8160c75d2d">
+<notes>
+<note appliesTo="source">line: 25</note>
+<note appliesTo="source">prefix: * </note>
+</notes>
+<segment>
+<source>Fixed the error sound when clicking an item in the list.</source>
+</segment>
+</unit>
+<unit id="4be76b07-19d2-43b1-8605-05cf9caf6954">
+<notes>
+<note appliesTo="source">line: 26</note>
+<note appliesTo="source">prefix: * </note>
+</notes>
+<segment>
+<source>The system tray list no longer includes the Clock and Show desktop buttons.</source>
+</segment>
+</unit>
+<unit id="17f7a421-9193-460d-a6aa-eeeda02ada75">
+<notes>
+<note appliesTo="source">line: 27</note>
+<note appliesTo="source">prefix: * </note>
+</notes>
+<segment>
+<source>The lists now say so when there is nothing to show.</source>
+</segment>
+</unit>
+<unit id="f5618a10-050e-4b49-8e00-0569aa46c07d">
+<notes>
+<note appliesTo="source">line: 28</note>
+<note appliesTo="source">prefix: * </note>
+</notes>
+<segment>
+<source>The minimum supported NVDA version is now 2026.1, so the add-on requires Windows 10 or later.</source>
+</segment>
+</unit>
+<unit id="5c7148d4-f840-46af-99da-dfbd1c9128b3">
+<notes>
+<note appliesTo="source">line: 30</note>
 <note appliesTo="source">prefix: ### </note>
 </notes>
 <segment>
@@ -137,7 +199,7 @@ $(ID:e959f2a8-7a6f-4836-8134-20c14643d111)
 </unit>
 <unit id="aeb3d2a7-6c7f-4f2c-98a6-3f171ea3f0ee">
 <notes>
-<note appliesTo="source">line: 24</note>
+<note appliesTo="source">line: 32</note>
 <note appliesTo="source">prefix: * </note>
 </notes>
 <segment>
@@ -146,7 +208,7 @@ $(ID:e959f2a8-7a6f-4836-8134-20c14643d111)
 </unit>
 <unit id="64357163-ab84-4f3f-a51c-9c69a8001538">
 <notes>
-<note appliesTo="source">line: 26</note>
+<note appliesTo="source">line: 34</note>
 <note appliesTo="source">prefix: ### </note>
 </notes>
 <segment>
@@ -155,7 +217,7 @@ $(ID:e959f2a8-7a6f-4836-8134-20c14643d111)
 </unit>
 <unit id="8dadc618-0ca8-4cd3-b4c2-2ae73333f11d">
 <notes>
-<note appliesTo="source">line: 28</note>
+<note appliesTo="source">line: 36</note>
 <note appliesTo="source">prefix: * </note>
 </notes>
 <segment>
@@ -164,7 +226,7 @@ $(ID:e959f2a8-7a6f-4836-8134-20c14643d111)
 </unit>
 <unit id="7c4ec471-1939-4077-9eeb-16b76296b3f6">
 <notes>
-<note appliesTo="source">line: 29</note>
+<note appliesTo="source">line: 37</note>
 <note appliesTo="source">prefix: * </note>
 </notes>
 <segment>
