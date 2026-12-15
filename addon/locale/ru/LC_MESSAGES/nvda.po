@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: nvdaaddons\n"
 "Report-Msgid-Bugs-To: 'nvda-translations@groups.io'\n"
 "POT-Creation-Date: 2026-12-08 14:07+0000\n"
-"PO-Revision-Date: 2026-12-08 14:09\n"
+"PO-Revision-Date: 2026-12-15 22:51\n"
 "Last-Translator: \n"
 "Language-Team: Russian\n"
 "Language: ru_RU\n"
@@ -37,7 +37,7 @@ msgstr "Значки Системного Лотка:"
 #. Translators: Shown in the system tray list dialog when no icons were found.
 #: addon\globalPlugins\systrayList\__init__.py:173
 msgid "No icons found on the System Tray."
-msgstr ""
+msgstr "Не найдено значков на системном лотке."
 
 #: addon\globalPlugins\systrayList\__init__.py:185
 msgid "Taskbar List"
@@ -50,7 +50,7 @@ msgstr "Значки запущенных приложений на панели
 #. Translators: Shown in the taskbar list dialog when no running applications were found.
 #: addon\globalPlugins\systrayList\__init__.py:188
 msgid "No running applications found on the taskbar."
-msgstr ""
+msgstr "Не найденно запущенных приложений на панели задач."
 
 #. Translators: A button on the system tray list dialog to perform left mouse click.
 #: addon\globalPlugins\systrayList\__init__.py:225
@@ -84,5 +84,5 @@ msgstr "При однократном нажатии NVDA+F11 показывае
 #. Translators: what's new content for the add-on version to be shown in the add-on store
 #: buildVars.py:29
 msgid "Fixed the system tray and taskbar lists on Windows 11 26H2, where they could fail to open. Fixed the error sound when clicking an item. The system tray list no longer includes the Clock and Show desktop buttons. The minimum supported NVDA version is now 2026.1 (Windows 10 or later)."
-msgstr ""
+msgstr "Исправлены списки системного лотка и панели задач в Windows 11 26H2, из-за которых они могли не открываться. Исправлен звук ошибки при нажатии на элемент. Список системного лотка больше не включает кнопки часов и показа рабочего стола. Минимальная поддерживаемая версия NVDA теперь 2026.1 (Windows 10 или выше)."
 

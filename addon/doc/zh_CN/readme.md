@@ -9,7 +9,7 @@ Rui 将一生中的大量时光奉献给了让盲人和低视力人士能够使�
 ---
 
 * 作者：Rui Fontes、Rui Batista、Joseph Lee 及 NVDA 社区贡献者
-* Minimum NVDA version: 2026.1
+* NVDA 版本最低要求：2026.1
 * 最后测试的 NVDA 版本：2026.2
 
 此插件允许您通过列表框读取并激活系统托盘或任务栏中的图标，以便轻松访问和操作这些项目。安装插件后，按一次 NVDA+F11 弹出系统托盘元素对话框，按两次则显示任务栏元素（即当前运行的应用程序）。
@@ -20,11 +20,11 @@ Rui 将一生中的大量时光奉献给了让盲人和低视力人士能够使�
 
 ### 2026.12.06
 
-* Fixed the system tray and taskbar lists on Windows 11 26H2, where they could fail to open. The lists now work the same way on all Windows 11 releases, including 24H2 and 25H2.
-* Fixed the error sound when clicking an item in the list.
-* The system tray list no longer includes the Clock and Show desktop buttons.
-* The lists now say so when there is nothing to show.
-* The minimum supported NVDA version is now 2026.1, so the add-on requires Windows 10 or later.
+* 修复了 Windows 11 26H2 版本中系统托盘和任务栏列表可能无法打开的问题。现在，这些列表在所有 Windows 11 版本（包括 24H2 和 25H2）中都能正常工作。
+* 修复了点击列表中的项目时出现的错误提示音。
+* 系统托盘列表中不再包含时钟和显示桌面按钮。
+* 即使没有任何内容可显示，列表上也会显示提示信息。
+* 目前支持的最低 NVDA 版本为 2026.1，因此该插件需要 Windows 10 或更高版本。
 
 ### 2026.08.24
 

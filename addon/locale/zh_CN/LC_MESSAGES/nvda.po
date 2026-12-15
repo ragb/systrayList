@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: nvdaaddons\n"
 "Report-Msgid-Bugs-To: 'nvda-translations@groups.io'\n"
 "POT-Creation-Date: 2026-12-08 14:07+0000\n"
-"PO-Revision-Date: 2026-12-08 14:09\n"
+"PO-Revision-Date: 2026-12-15 00:19\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
 "Language: zh_CN\n"
@@ -37,7 +37,7 @@ msgstr "系统托盘的图标："
 #. Translators: Shown in the system tray list dialog when no icons were found.
 #: addon\globalPlugins\systrayList\__init__.py:173
 msgid "No icons found on the System Tray."
-msgstr ""
+msgstr "系统托盘中未找到图标。"
 
 #: addon\globalPlugins\systrayList\__init__.py:185
 msgid "Taskbar List"
@@ -50,7 +50,7 @@ msgstr "正在运行程序的任务栏图标:"
 #. Translators: Shown in the taskbar list dialog when no running applications were found.
 #: addon\globalPlugins\systrayList\__init__.py:188
 msgid "No running applications found on the taskbar."
-msgstr ""
+msgstr "任务栏上未找到正在运行的应用程序。"
 
 #. Translators: A button on the system tray list dialog to perform left mouse click.
 #: addon\globalPlugins\systrayList\__init__.py:225
@@ -84,5 +84,5 @@ msgstr "用“NVDA+F11”显示系统托盘按钮的列表；连按两次，显�
 #. Translators: what's new content for the add-on version to be shown in the add-on store
 #: buildVars.py:29
 msgid "Fixed the system tray and taskbar lists on Windows 11 26H2, where they could fail to open. Fixed the error sound when clicking an item. The system tray list no longer includes the Clock and Show desktop buttons. The minimum supported NVDA version is now 2026.1 (Windows 10 or later)."
-msgstr ""
+msgstr "修复了 Windows 11 26H2 上系统托盘和任务栏列表可能无法打开的问题。修复了点击项目时的错误提示音。系统托盘列表不再包含时钟和“显示桌面”按钮。最低支持的 NVDA 版本现为 2026.1（Windows 10 或更高版本）。"
 
