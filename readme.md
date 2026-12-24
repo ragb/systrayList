@@ -18,6 +18,10 @@ Note that you can access the windows system tray in any screen reader software u
 
 ## Changelog
 
+### 2026.12.24
+
+* Updated the Bulgarian, Finnish, Kurmanji, Russian, Simplified Chinese and Turkish translations.
+
 ### 2026.12.06
 
 * Fixed the system tray and taskbar lists on Windows 11 26H2, where they could fail to open. The lists now work the same way on all Windows 11 releases, including 24H2 and 25H2.
